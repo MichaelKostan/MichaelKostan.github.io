@@ -1,14 +1,16 @@
 ---
 layout: default
-title: Michael's Articles
+title: Home
 ---
 
 # Kia Ora.
 
 This is where I think out loud.
 
----
+## Projects
 
-More to come soon
+[GitHub: Portable HTML](https://github.com/MichaelKostan/portable-html)<br>
+Your own small tool as a single HTML file. It runs in your browser and holds the page, its look, its code and your data.
 
----
+[GitHub: RouteLine](https://github.com/MichaelKostan/routeline)<br>
+Journey planning with custom routes and map styles, using the Google Maps API, as one HTML file you share like any other file.
